@@ -22,7 +22,7 @@ author_profile: true
 * Gellman, J. & Holland, L. (2026). "Willingness to Pay for Wildfire Smoke Avoidance."
 
 **Publications**
-* Boomhower, J., Fowlie, M., Gellman, J., & Plantinga, A. (2025). "How Are Insurance Markets Adapting to Climate Change? Risk Classification and Pricing in the Market for Homeowners Insurance." NBER Working Paper No. 32625. Accepted, *American Economic Review: Insights*. [Article](https://jacobgellman.github.io/files/boomhower_et_al_2026-insurance_markets_climate_change_risk.pdf).
+* Boomhower, J., Fowlie, M., Gellman, J., & Plantinga, A. (2026). "How Are Insurers Pricing Climate Risk? Asymmetric Risk Classification in the Market for Homeowners Insurance." NBER Working Paper No. 32625. Accepted, *American Economic Review: Insights*. [Article](https://jacobgellman.github.io/files/boomhower_et_al_2026-insurance_markets_climate_change_risk.pdf).
 
 * Gellman, J., Walls, M., & Wibbenmeyer, M. (2025). "Welfare Losses from Wildfire Smoke: Evidence from Daily Outdoor Recreation Data." RFF Working Paper No. 23-21. *Journal of Environmental Economics and Management*, 132, 103166. [Article](https://jacobgellman.github.io/files/gellman_et_al_2025-welfare_losses_wildfire_smoke_recreation.pdf).
 
